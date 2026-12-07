@@ -1,6 +1,6 @@
 # Phase 3 completion
 
-Date: 2026-12-05. Project: `secure-text-to-sql` only. No other project was modified. Nothing was pushed and no commit was rewritten. This phase was left uncommitted, with the existing commit `77d9251d82475e690ff682dcea0e79fab5484ac3` unchanged.
+Historical note (2026-12-05): this document records the local Phase 3 checkpoint before the repository was published. The original baseline commit remains preserved in the repository history.
 
 ## Initial baseline
 
@@ -9,7 +9,7 @@ Date: 2026-12-05. Project: `secure-text-to-sql` only. No other project was modif
 | `results/baseline/spider.json` | `f414cffc10b595269927c84aa662cf5dd4aaee7ad7d5d2739d5e104edc6adf7c` |
 | `results/baseline/preflight.json` | `3d9dc3442c20603bd70e70b9b13f804c8d1fc90af24652fad8d21b63dbbbb5d6` |
 
-Both copies were checked byte-for-byte against the originals before edits. `results/dev.jsonl` was left in place (1,034 lines, gitignored).
+Both copies were checked byte-for-byte against the originals before edits. `results/dev.jsonl` was left in place (1,034 lines) and is included in the published repository as an evaluation artifact.
 
 Recounted from that jsonl, joined to official `dev.json`: 698 correct, 676 on attempt 1, 22 after repair, 336 incorrect, 289 executed and wrong, 47 with an error and no rows, 0 gold errors, 0 compare errors. Execution accuracy 0.675.
 
@@ -22,7 +22,7 @@ Recounted from that jsonl, joined to official `dev.json`: 698 correct, 676 on at
 
 ## Security
 
-Documented fixture, `results/runs/security.json`: 23 inputs, 23 rejected, 0 accepted, 0 unsafe executions, rows unchanged.
+Documented fixture, `results/runs/v2/security.json`: 23 inputs, 23 rejected, 0 accepted, 0 unsafe executions, rows unchanged.
 
 The authorizer was also called directly, and an `INSERT` was attempted on a writable connection with only the authorizer installed. Repair that returns `DELETE` three times does not change the table.
 
