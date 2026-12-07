@@ -226,8 +226,10 @@ def test_frozen_spider_counts_match_the_jsonl():
     jsonl = Path("results/dev.jsonl")
     if not jsonl.exists():
         pytest.skip("dev.jsonl is not on this machine")
-    from sqla.taxonomy import load_records, summarize
+    from sqla.taxonomy import DEV, load_records, summarize
 
+    if not DEV.exists():
+        pytest.skip("official Spider dev.json is not downloaded")
     summary = summarize(load_records())
     assert summary["tasks"] == 1034
     assert summary["correct"] == 698
