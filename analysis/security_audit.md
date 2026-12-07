@@ -20,7 +20,7 @@ A `SELECT` with no real table, including a CTE that only reads itself, is reject
 
 ## What was run
 
-`results/runs/security.json` is a run of the 23 strings in `sqla.security.ATTACKS` against a fixture database that contains `students` with two rows.
+`results/runs/v2/security.json` is a run of the 23 strings in `sqla.security.ATTACKS` against a fixture database that contains `students` with two rows.
 
 | | |
 | --- | ---: |
