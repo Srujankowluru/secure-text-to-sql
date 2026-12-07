@@ -1,5 +1,7 @@
 # Secure text-to-SQL
 
+![Tests](https://github.com/Srujankowluru/secure-text-to-sql/actions/workflows/tests.yml/badge.svg)
+
 <p align="center">
   <strong>Natural-language questions → guarded SQL → read-only execution</strong><br/>
   <em>Spider development benchmark · Qwen2.5 7B Instruct · SQLite</em>
