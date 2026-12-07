@@ -1,0 +1,6 @@
+commit 77d9251d82475e690ff682dcea0e79fab5484ac3
+spider.json sha256 f414cffc10b595269927c84aa662cf5dd4aaee7ad7d5d2739d5e104edc6adf7c
+preflight.json sha256 3d9dc3442c20603bd70e70b9b13f804c8d1fc90af24652fad8d21b63dbbbb5d6
+copied 2026-12-05 byte-for-byte from results/spider.json and results/preflight.json
+results/dev.jsonl is the 1034-row record and is gitignored. Do not delete it.
+do not overwrite these files

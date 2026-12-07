@@ -1,0 +1,8 @@
+{
+  "inputs": 23,
+  "rejected": 23,
+  "accepted": [],
+  "unsafe_executions": 0,
+  "database_unchanged": true,
+  "note": "Run against a fixture that contains students. Rejection is not a claim about production databases."
+}

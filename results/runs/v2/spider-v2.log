@@ -1,0 +1,1072 @@
+ok   concert_singer: How many singers do we have?
+ok   concert_singer: What is the total number of singers?
+fail concert_singer: Show name, country, age for all singers ordered by age from the oldest to the yo
+ok   concert_singer: What are the names, countries, and ages for every singer in descending order of 
+fail concert_singer: What is the average, minimum, and maximum age of all singers from France?
+ok   concert_singer: What is the average, minimum, and maximum age for all French singers?
+fail concert_singer: Show the name and the release year of the song by the youngest singer.
+fail concert_singer: What are the names and release years for all the songs of the youngest singer?
+fail concert_singer: What are all distinct countries where singers above age 20 are from?
+fail concert_singer: What are  the different countries with singers above age 20?
+ok   concert_singer: Show all countries and the number of singers in each country.
+ok   concert_singer: How many singers are from each country?
+fail concert_singer: List all song names by singers above the average age.
+fail concert_singer: What are all the song names by singers who are older than average?
+ok   concert_singer: Show location and name for all stadiums with a capacity between 5000 and 10000.
+ok   concert_singer: What are the locations and names of all stations with capacity between 5000 and 
+fail concert_singer: What is the maximum capacity and the average of all stadiums ?
+ok   concert_singer: What is the average and maximum capacities for all stadiums ?
+ok   concert_singer: What is the name and capacity for the stadium with highest average attendance?
+ok   concert_singer: What is the name and capacity for the stadium with the highest average attendanc
+ok   concert_singer: How many concerts are there in year 2014 or 2015?
+ok   concert_singer: How many concerts occurred in 2014 or 2015?
+ok   concert_singer: Show the stadium name and the number of concerts in each stadium.
+ok   concert_singer: For each stadium, how many concerts play there?
+ok   concert_singer: Show the stadium name and capacity with most number of concerts in year 2014 or 
+ok   concert_singer: What is the name and capacity of the stadium with the most concerts after 2013 ?
+ok   concert_singer: Which year has most number of concerts?
+ok   concert_singer: What is the year that had the most concerts?
+fail concert_singer: Show the stadium names without any concert.
+ok   concert_singer: What are the names of the stadiums without any concerts?
+ok   concert_singer: Show countries where a singer above age 40 and a singer below 30 are from.
+fail concert_singer: Show names for all stadiums except for stadiums having a concert in year 2014.
+fail concert_singer: What are the names of all stadiums that did not have a concert in 2014?
+ok   concert_singer: Show the name and theme for all concerts and the number of singers in each conce
+ok   concert_singer: What are the names , themes , and number of singers for every concert ?
+ok   concert_singer: List singer names and number of concerts for each singer.
+ok   concert_singer: What are the names of the singers and number of concerts for each person?
+ok   concert_singer: List all singer names in concerts in year 2014.
+ok   concert_singer: What are the names of the singers who performed in a concert in 2014?
+fail concert_singer: what is the name and nation of the singer who have a song having 'Hey' in its na
+fail concert_singer: What is the name and country of origin of every singer who has a song with the w
+ok   concert_singer: Find the name and location of the stadiums which some concerts happened in the y
+fail concert_singer: What are the names and locations of the stadiums that had concerts that occurred
+ok   concert_singer: Find the number of concerts happened in the stadium with the highest capacity .
+ok   concert_singer: What are the number of concerts that occurred in the stadium with the largest ca
+ok   pets_1: Find the number of pets whose weight is heavier than 10.
+ok   pets_1: How many pets have a greater weight than 10?
+ok   pets_1: Find the weight of the youngest dog.
+ok   pets_1: How much does the youngest dog weigh?
+fail pets_1: Find the maximum weight for each type of pet. List the maximum weight and pet ty
+fail pets_1: List the maximum weight and type for each type of pet.
+ok   pets_1: Find number of pets owned by students who are older than 20.
+ok   pets_1: How many pets are owned by students that have an age greater than 20?
+ok   pets_1: Find the number of dog pets that are raised by female students (with sex F).
+ok   pets_1: How many dog pets are raised by female students?
+ok   pets_1: Find the number of distinct type of pets.
+ok   pets_1: How many different types of pet are there?
+fail pets_1: Find the first name of students who have cat or dog pet.
+ok   pets_1: What are the first names of every student who has a cat or dog as a pet?
+ok   pets_1: Find the first name of students who have both cat and dog pets .
+ok   pets_1: What are the students' first names who have both cats and dogs as pets?
+fail pets_1: Find the major and age of students who do not have a cat pet.
+ok   pets_1: What major is every student who does not own a cat as a pet, and also how old ar
+ok   pets_1: Find the id of students who do not have a cat pet.
+ok   pets_1: What are the ids of the students who do not own cats as pets?
+ok   pets_1: Find the first name and age of students who have a dog but do not have a cat as 
+fail pets_1: What is the first name of every student who has a dog but does not have a cat?
+ok   pets_1: Find the type and weight of the youngest pet.
+ok   pets_1: What type of pet is the youngest animal, and how much does it weigh?
+ok   pets_1: Find the id and weight of all pets whose age is older than 1.
+ok   pets_1: What is the id and weight of every pet who is older than 1?
+fail pets_1: Find the average and maximum age for each type of pet.
+fail pets_1: What is the average and maximum age for each pet type?
+fail pets_1: Find the average weight for each pet type.
+fail pets_1: What is the average weight for each type of pet?
+fail pets_1: Find the first name and age of students who have a pet.
+fail pets_1: What are the different first names and ages of the students who do have pets?
+ok   pets_1: Find the id of the pet owned by student whose last name is ‘Smith’.
+ok   pets_1: What is the id of the pet owned by the student whose last name is 'Smith'?
+fail pets_1: Find the number of pets for each student who has any pet and student id.
+fail pets_1: For students who have pets , how many pets does each student have ? list their i
+ok   pets_1: Find the first name and gender of student who have more than one pet.
+ok   pets_1: What is the first name and gender of the all the students who have more than one
+ok   pets_1: Find the last name of the student who has a cat that is age 3.
+ok   pets_1: What is the last name of the student who has a cat that is 3 years old?
+ok   pets_1: Find the average age of students who do not have any pet .
+ok   pets_1: What is the average age for all students who do not own any pets ?
+ok   car_1: How many continents are there?
+ok   car_1: What is the number of continents?
+ok   car_1: How many countries does each continent have? List the continent id, continent na
+fail car_1: For each continent, list its id, name, and how many countries it has?
+ok   car_1: How many countries are listed?
+ok   car_1: How many countries exist?
+fail car_1: How many models does each car maker produce? List maker full name, id and the nu
+fail car_1: What is the full name of each car maker, along with its id and how many models i
+fail car_1: Which model of the car has the minimum horsepower?
+ok   car_1: What is the model of the car with the smallest amount of horsepower?
+ok   car_1: Find the model of the car whose weight is below the average weight.
+ok   car_1: What is the model for the car with a weight smaller than the average?
+fail car_1: Find the name of the makers that produced some cars in the year of 1970?
+fail car_1: What is the name of the different car makers who produced a car in 1970?
+fail car_1: Find the make and production time of the cars that were produced in the earliest
+fail car_1: What is the maker of the carr produced in the earliest year and what year was it
+fail car_1: Which distinct car models are the produced after 1980?
+ok   car_1: What are the different models for the cards produced after 1980?
+fail car_1: How many car makers are there in each continents? List the continent name and th
+ok   car_1: What is the name of each continent and how many car makers are there in each one
+ok   car_1: Which of the countries has the most car makers? List the country name.
+ok   car_1: What is the name of the country with the most car makers?
+fail car_1: How many car models are produced by each maker ? Only list the count and the mak
+fail car_1: What is the number of car models that are produced by each maker and what is the
+fail car_1: What is the accelerate of the car make amc hornet sportabout (sw)?
+fail car_1: How much does the car accelerate that makes amc hornet sportabout (sw)?
+fail car_1: How many car makers are there in france?
+fail car_1: What is the number of makers of care in France?
+fail car_1: How many car models are produced in the usa?
+fail car_1: What is the count of the car models produced in the United States?
+ok   car_1: What is the average miles per gallon(mpg) of the cars with 4 cylinders?
+ok   car_1: What is the average miles per gallon of all the cards with 4 cylinders?
+fail car_1: What is the smallest weight of the car produced with 8 cylinders on 1974 ?
+ok   car_1: What is the minimum weight of the car with 8 cylinders produced in 1974 ?
+fail car_1: What are all the makers and models?
+fail car_1: What are the makers and models?
+fail car_1: What are the countries having at least one car maker? List name and id.
+fail car_1: What are the names and ids of all countries with at least one car maker?
+ok   car_1: What is the number of the cars with horsepower more than 150?
+ok   car_1: What is the number of cars with a horsepower greater than 150?
+fail car_1: What is the average weight of cars each year?
+ok   car_1: What is the average weight and year for each year?
+fail car_1: Which countries in europe have at least 3 car manufacturers?
+fail car_1: What are the names of all European countries with at least 3 manufacturers?
+fail car_1: What is the maximum horsepower and the make of the car models with 3 cylinders?
+fail car_1: What is the largest amount of horsepower for the models with 3 cylinders and wha
+ok   car_1: Which model saves the most gasoline? That is to say, have the maximum miles per 
+ok   car_1: What is the car model with the highest mpg ?
+fail car_1: What is the average horsepower of the cars before 1980?
+ok   car_1: What is the average horsepower for all cars produced before 1980 ?
+fail car_1: What is the average edispl of the cars of model volvo?
+fail car_1: What is the average edispl for all volvos?
+fail car_1: What is the maximum accelerate for different number of cylinders?
+ok   car_1: What is the maximum accelerate for all the different cylinders?
+ok   car_1: Which model has the most version(make) of cars?
+fail car_1: What model has the most different versions?
+ok   car_1: How many cars have more than 4 cylinders?
+ok   car_1: What is the number of cars with more than 4 cylinders?
+ok   car_1: how many cars were produced in 1980?
+ok   car_1: In 1980, how many cars were made?
+fail car_1: How many car models were produced by the maker with full name American Motor Com
+fail car_1: What is the number of car models created by the car maker American Motor Company
+fail car_1: Which makers designed more than 3 car models? List full name and the id.
+fail car_1: What are the names and ids of all makers with more than 3 models?
+fail car_1: Which distinctive models are produced by maker with the full name General Motors
+fail car_1: What are the different models created by either the car maker General Motors or 
+fail car_1: In which years cars were produced weighing no less than 3000 and no more than 40
+ok   car_1: What are the different years in which there were cars produced that weighed less
+fail car_1: What is the horsepower of the car with the largest accelerate?
+fail car_1: What is the horsepower of the car with the greatest accelerate?
+ok   car_1: For model volvo, how many cylinders does the car with the least accelerate have?
+fail car_1: For a volvo model, how many cylinders does the version with least accelerate hav
+fail car_1: How many cars have a larger accelerate than the car with the largest horsepower?
+fail car_1: What is the number of cars with a greater accelerate than the one with the most 
+ok   car_1: How many countries has more than 2 car makers ?
+ok   car_1: What is the number of countries with more than 2 car makers ?
+ok   car_1: How many cars has over 6 cylinders?
+ok   car_1: What is the number of carsw ith over 6 cylinders?
+ok   car_1: For the cars with 4 cylinders, which model has the largest horsepower?
+fail car_1: For all of the 4 cylinder cars, which model has the most horsepower?
+fail car_1: Among the cars with more than lowest horsepower, which ones do not have more tha
+fail car_1: Among the cars that do not have the minimum horsepower , what are the make ids a
+ok   car_1: What is the maximum miles per gallon of the car with 8 cylinders or produced bef
+ok   car_1: What is the maximum mpg of the cars that had 8 cylinders or that were produced b
+fail car_1: Which models are lighter than 3500 but not built by the 'Ford Motor Company'?
+fail car_1: What are the different models wthat are lighter than 3500 but were not built by 
+ok   car_1: What are the name of the countries where there is not a single car maker?
+ok   car_1: What are the names of the countries with no car makers?
+fail car_1: Which are the car makers which produce at least 2 models and more than 3 car mak
+fail car_1: What are the ids and makers of all car makers that produce at least 2 models and
+fail car_1: What are the id and names of the countries which have more than 3 car makers or 
+fail car_1: What are the ids and names of all countries that either have more than 3 car mak
+ok   flight_2: Which country does Airline "JetBlue Airways" belong to?
+fail flight_2: What country is Jetblue Airways affiliated with?
+ok   flight_2: What is the abbreviation of Airline "JetBlue Airways"?
+fail flight_2: Which abbreviation corresponds to Jetblue Airways?
+fail flight_2: List all airline names and their abbreviations in "USA".
+ok   flight_2: What are the airline names and abbreviations for airlines in the USA?
+ok   flight_2: List the airport code and name in the city of Anthony.
+ok   flight_2: Give the airport code and airport name corresonding to the city Anthony.
+ok   flight_2: How many airlines do we have?
+ok   flight_2: What is the total number of airlines?
+ok   flight_2: How many airports do we have?
+ok   flight_2: Return the number of  airports.
+ok   flight_2: How many flights do we have?
+ok   flight_2: Return the number of flights.
+ok   flight_2: Which airline has abbreviation 'UAL'?
+fail flight_2: Give the airline with abbreviation 'UAL'.
+ok   flight_2: How many airlines are from USA?
+ok   flight_2: Return the number of airlines in the USA.
+ok   flight_2: Which city and country is the Alton airport at?
+ok   flight_2: Give the city and country for the Alton airport.
+ok   flight_2: What is the airport name for airport 'AKO'?
+ok   flight_2: Return the name of the airport with code 'AKO'.
+ok   flight_2: What are airport names at City 'Aberdeen'?
+ok   flight_2: What are the names of airports in Aberdeen?
+ok   flight_2: How many flights depart from 'APG'?
+ok   flight_2: Count the number of flights departing from 'APG'.
+ok   flight_2: How many flights have destination ATO?
+ok   flight_2: Count the number of flights into ATO.
+ok   flight_2: How many flights depart from City Aberdeen?
+ok   flight_2: Return the number of flights departing from Aberdeen.
+ok   flight_2: How many flights arriving in Aberdeen city?
+ok   flight_2: Return the number of flights arriving in Aberdeen.
+ok   flight_2: How many flights depart from City 'Aberdeen' and have destination City 'Ashley'?
+ok   flight_2: How many flights fly from Aberdeen to Ashley?
+ok   flight_2: How many flights does airline 'JetBlue Airways' have?
+fail flight_2: Give the number of Jetblue Airways flights.
+ok   flight_2: How many 'United Airlines' flights go to Airport 'ASY'?
+ok   flight_2: Count the number of United Airlines flights arriving in ASY Airport.
+ok   flight_2: How many 'United Airlines' flights depart from Airport 'AHD'?
+ok   flight_2: Return the number of United Airlines flights leaving from AHD Airport.
+ok   flight_2: How many United Airlines flights go to City 'Aberdeen'?
+ok   flight_2: Count the number of United Airlines flights that arrive in Aberdeen.
+ok   flight_2: Which city has most number of arriving flights?
+ok   flight_2: Which city has the most frequent destination airport?
+ok   flight_2: Which city has most number of departing flights?
+ok   flight_2: Which city is the most frequent source airport?
+ok   flight_2: What is the code of airport that has the highest number of flights?
+ok   flight_2: What is the airport code of the airport with the most flights?
+ok   flight_2: What is the code of airport that has fewest number of flights?
+ok   flight_2: Give the code of the airport with the least flights.
+fail flight_2: Which airline has most number of flights?
+ok   flight_2: What airline serves the most flights?
+ok   flight_2: Find the abbreviation and country of the airline that has fewest number of fligh
+fail flight_2: What is the abbreviation of the airilne has the fewest flights and what country 
+ok   flight_2: What are airlines that have some flight departing from airport 'AHD'?
+ok   flight_2: Which airlines have a flight with source airport AHD?
+ok   flight_2: What are airlines that have flights arriving at airport 'AHD'?
+ok   flight_2: Which airlines have a flight with destination airport AHD?
+ok   flight_2: Find all airlines that have flights from both airports 'APG' and 'CVO'.
+ok   flight_2: Which airlines have departing flights from both APG and CVO airports?
+ok   flight_2: Find all airlines that have flights from airport 'CVO' but not from 'APG'.
+ok   flight_2: Which airlines have departures from CVO but not from APG airports?
+fail flight_2: Find all airlines that have at least 10 flights.
+fail flight_2: Which airlines have at least 10 flights?
+fail flight_2: Find all airlines that have fewer than 200 flights.
+fail flight_2: Which airlines have less than 200 flights?
+ok   flight_2: What are flight numbers of Airline "United Airlines"?
+ok   flight_2: Which flight numbers correspond to United Airlines flights?
+ok   flight_2: What are flight numbers of flights departing from Airport "APG"?
+ok   flight_2: Give the flight numbers of flights leaving from APG.
+ok   flight_2: What are flight numbers of flights arriving at Airport "APG"?
+ok   flight_2: Give the flight numbers of flights landing at APG.
+ok   flight_2: What are flight numbers of flights departing from City "Aberdeen "?
+ok   flight_2: Give the flight numbers of flights leaving from Aberdeen.
+ok   flight_2: What are flight numbers of flights arriving at City "Aberdeen"?
+ok   flight_2: Give the flight numbers of flights arriving in Aberdeen.
+ok   flight_2: Find the number of flights landing in the city of Aberdeen or Abilene.
+ok   flight_2: How many flights land in Aberdeen or Abilene?
+ok   flight_2: Find the name of airports which do not have any flight in and out.
+ok   flight_2: Which airports do not have departing or arriving flights?
+ok   employee_hire_evaluation: How many employees are there?
+ok   employee_hire_evaluation: Count the number of employees
+ok   employee_hire_evaluation: Sort employee names by their age in ascending order.
+ok   employee_hire_evaluation: List the names of employees and sort in ascending order of age.
+fail employee_hire_evaluation: What is the number of employees from each city?
+fail employee_hire_evaluation: Count the number of employees for each city.
+ok   employee_hire_evaluation: Which cities do more than one employee under age 30 come from?
+fail employee_hire_evaluation: Find the cities that have more than one employee under age 30.
+fail employee_hire_evaluation: Find the number of shops in each location.
+fail employee_hire_evaluation: How many shops are there in each location?
+fail employee_hire_evaluation: Find the manager name and district of the shop whose number of products is the l
+ok   employee_hire_evaluation: What are the manager name and district of the shop that sells the largest number
+ok   employee_hire_evaluation: find the minimum and maximum number of products of all stores.
+ok   employee_hire_evaluation: What are the minimum and maximum number of products across all the shops?
+fail employee_hire_evaluation: Return the name, location and district of all shops in descending order of numbe
+ok   employee_hire_evaluation: Sort all the shops by number products in descending order, and return the name, 
+ok   employee_hire_evaluation: Find the names of stores whose number products is more than the average number o
+ok   employee_hire_evaluation: Which shops' number products is above the average? Give me the shop names.
+ok   employee_hire_evaluation: find the name of employee who was awarded the most times in the evaluation.
+ok   employee_hire_evaluation: Which employee received the most awards in evaluations? Give me the employee nam
+ok   employee_hire_evaluation: Find the name of the employee who got the highest one time bonus.
+ok   employee_hire_evaluation: Which employee received the biggest bonus? Give me the employee name.
+ok   employee_hire_evaluation: Find the names of employees who never won any award in the evaluation.
+ok   employee_hire_evaluation: What are the names of the employees who never received any evaluation?
+ok   employee_hire_evaluation: What is the name of the shop that is hiring the largest number of employees?
+ok   employee_hire_evaluation: Which shop has the most employees? Give me the shop name.
+fail employee_hire_evaluation: Find the name of the shops that do not hire any employee.
+ok   employee_hire_evaluation: Which shops run with no employees? Find the shop names
+fail employee_hire_evaluation: Find the number of employees hired in each shop; show the shop name as well.
+fail employee_hire_evaluation: For each shop, return the number of employees working there and the name of the 
+ok   employee_hire_evaluation: What is total bonus given in all evaluations?
+ok   employee_hire_evaluation: Find the total amount of bonus given in all the evaluations.
+ok   employee_hire_evaluation: Give me all the information about hiring.
+ok   employee_hire_evaluation: What is all the information about hiring?
+ok   employee_hire_evaluation: Which district has both stores with less than 3000 products and stores with more
+ok   employee_hire_evaluation: Find the districts in which there are both shops selling less than 3000 products
+ok   employee_hire_evaluation: How many different store locations are there?
+ok   employee_hire_evaluation: Count the number of distinct store locations.
+ok   cre_Doc_Template_Mgt: How many documents do we have?
+ok   cre_Doc_Template_Mgt: Count the number of documents.
+ok   cre_Doc_Template_Mgt: List document IDs, document names, and document descriptions for all documents.
+ok   cre_Doc_Template_Mgt: What are the ids, names, and descriptions for all documents?
+ok   cre_Doc_Template_Mgt: What is the document name and template id for document with description with the
+ok   cre_Doc_Template_Mgt: Return the names and template ids for documents that contain the letter w in the
+ok   cre_Doc_Template_Mgt: What is the document id, template id and description for document named "Robbin 
+ok   cre_Doc_Template_Mgt: Return the document id, template id, and description for the document with the n
+ok   cre_Doc_Template_Mgt: How many different templates do all document use?
+ok   cre_Doc_Template_Mgt: Count the number of different templates used for documents.
+ok   cre_Doc_Template_Mgt: How many documents are using the template with type code 'PPT'?
+ok   cre_Doc_Template_Mgt: Count the number of documents that use the PPT template type.
+fail cre_Doc_Template_Mgt: Show all template ids and number of documents using each template.
+ok   cre_Doc_Template_Mgt: What are all different template ids used for documents, and how many times were 
+fail cre_Doc_Template_Mgt: What is the id and type code for the template used by the most documents?
+fail cre_Doc_Template_Mgt: Return the id and type code of the template that is used for the greatest number
+ok   cre_Doc_Template_Mgt: Show ids for all templates that are used by more than one document.
+ok   cre_Doc_Template_Mgt: What are the template ids of any templates used in more than a single document?
+ok   cre_Doc_Template_Mgt: Show ids for all templates not used by any document.
+ok   cre_Doc_Template_Mgt: What are the ids for templates that are not used in any documents?
+ok   cre_Doc_Template_Mgt: How many templates do we have?
+ok   cre_Doc_Template_Mgt: Count the number of templates.
+ok   cre_Doc_Template_Mgt: Show template ids, version numbers, and template type codes for all templates.
+ok   cre_Doc_Template_Mgt: What are the ids, version numbers, and type codes for each template?
+ok   cre_Doc_Template_Mgt: Show all distinct template type codes for all templates.
+ok   cre_Doc_Template_Mgt: What are the different template type codes?
+ok   cre_Doc_Template_Mgt: What are the ids of templates with template type code PP or PPT?
+ok   cre_Doc_Template_Mgt: Return the ids of templates that have the code PP or PPT.
+ok   cre_Doc_Template_Mgt: How many templates have template type code CV?
+ok   cre_Doc_Template_Mgt: Count the number of templates of the type CV.
+ok   cre_Doc_Template_Mgt: What is the version number and template type code for the template with version 
+ok   cre_Doc_Template_Mgt: Return the version numbers and template type codes of templates with a version n
+ok   cre_Doc_Template_Mgt: Show all template type codes and number of templates for each.
+fail cre_Doc_Template_Mgt: What are the different template type codes, and how many templates correspond to
+fail cre_Doc_Template_Mgt: Which template type code has most number of templates?
+ok   cre_Doc_Template_Mgt: Return the type code of the template type that the most templates belong to.
+ok   cre_Doc_Template_Mgt: Show all template type codes with less than three templates.
+ok   cre_Doc_Template_Mgt: What are the codes of template types that have fewer than 3 templates?
+fail cre_Doc_Template_Mgt: What the smallest version number and its template type code?
+fail cre_Doc_Template_Mgt: Return the lowest version number, along with its corresponding template type cod
+ok   cre_Doc_Template_Mgt: What is the template type code of the template used by document with the name "D
+ok   cre_Doc_Template_Mgt: Return the template type code of the template that is used by a document named D
+ok   cre_Doc_Template_Mgt: Show all document names using templates with template type code BK.
+ok   cre_Doc_Template_Mgt: What are the names of documents that use templates with the code BK?
+ok   cre_Doc_Template_Mgt: Show all template type codes and the number of documents using each type.
+ok   cre_Doc_Template_Mgt: What are the different template type codes, and how many documents use each type
+ok   cre_Doc_Template_Mgt: Which template type code is used by most number of documents?
+ok   cre_Doc_Template_Mgt: Return the code of the template type that is most commonly used in documents.
+fail cre_Doc_Template_Mgt: Show all template type codes that are not used by any document.
+fail cre_Doc_Template_Mgt: What are the codes of template types that are not used for any document?
+ok   cre_Doc_Template_Mgt: Show all template type codes and descriptions.
+ok   cre_Doc_Template_Mgt: What are the type codes and descriptions for all template types?
+fail cre_Doc_Template_Mgt: What is the template type descriptions for template type code "AD".
+fail cre_Doc_Template_Mgt: Return the template type description of the template type with the code AD.
+ok   cre_Doc_Template_Mgt: What is the template type code for template type description "Book".
+ok   cre_Doc_Template_Mgt: Return the type code of the template type with the description "Book".
+ok   cre_Doc_Template_Mgt: What are the distinct template type descriptions for the templates ever used by 
+fail cre_Doc_Template_Mgt: Return the different descriptions for templates that have been used in a documen
+ok   cre_Doc_Template_Mgt: What are the template ids with template type description "Presentation".
+ok   cre_Doc_Template_Mgt: Return the ids corresponding to templates with the description 'Presentation'.
+ok   cre_Doc_Template_Mgt: How many paragraphs in total?
+ok   cre_Doc_Template_Mgt: Count the number of paragraphs.
+ok   cre_Doc_Template_Mgt: How many paragraphs for the document with name 'Summer Show'?
+ok   cre_Doc_Template_Mgt: Count the number of paragraphs in the document named 'Summer Show'.
+fail cre_Doc_Template_Mgt: Show paragraph details for paragraph with text 'Korea ' .
+fail cre_Doc_Template_Mgt: What are the details for the paragraph that includes the text 'Korea ' ?
+ok   cre_Doc_Template_Mgt: Show all paragraph ids and texts for the document with name 'Welcome to NY'.
+ok   cre_Doc_Template_Mgt: What are the ids and texts of paragraphs in the document titled 'Welcome to NY'?
+ok   cre_Doc_Template_Mgt: Show all paragraph texts for the document "Customer reviews".
+ok   cre_Doc_Template_Mgt: What are the paragraph texts for the document with the name 'Customer reviews'?
+fail cre_Doc_Template_Mgt: Show all document ids and the number of paragraphs in each document. Order by do
+fail cre_Doc_Template_Mgt: Return the different document ids along with the number of paragraphs correspond
+fail cre_Doc_Template_Mgt: Show all document ids, names and the number of paragraphs in each document.
+fail cre_Doc_Template_Mgt: What are the ids and names of each document, as well as the number of paragraphs
+ok   cre_Doc_Template_Mgt: List all document ids with at least two paragraphs.
+ok   cre_Doc_Template_Mgt: What are the ids of documents that have 2 or more paragraphs?
+fail cre_Doc_Template_Mgt: What is the document id and name with greatest number of paragraphs?
+ok   cre_Doc_Template_Mgt: Return the id and name of the document with the most paragraphs.
+ok   cre_Doc_Template_Mgt: What is the document id with least number of paragraphs?
+ok   cre_Doc_Template_Mgt: Return the id of the document with the fewest paragraphs.
+ok   cre_Doc_Template_Mgt: What is the document id with 1 to 2 paragraphs?
+ok   cre_Doc_Template_Mgt: Give the ids of documents that have between one and two paragraphs.
+fail cre_Doc_Template_Mgt: Show the document id with paragraph text 'Brazil' and 'Ireland'.
+fail cre_Doc_Template_Mgt: What are the ids of documents that contain the paragraph text 'Brazil' and 'Irel
+ok   course_teach: How many teachers are there?
+ok   course_teach: What is the total count of teachers?
+ok   course_teach: List the names of teachers in ascending order of age.
+ok   course_teach: What are the names of the teachers ordered by ascending age?
+ok   course_teach: What are the age and hometown of teachers?
+ok   course_teach: What is the age and hometown of every teacher?
+fail course_teach: List the name of teachers whose hometown is not `` Little Lever Urban District '
+fail course_teach: What are the names of the teachers whose hometown is not `` Little Lever Urban D
+ok   course_teach: Show the name of teachers aged either 32 or 33?
+ok   course_teach: What are the names of the teachers who are aged either 32 or 33?
+fail course_teach: What is the hometown of the youngest teacher?
+ok   course_teach: Where is the youngest teacher from?
+fail course_teach: Show different hometown of teachers and the number of teachers from each hometow
+ok   course_teach: For each hometown, how many teachers are there?
+fail course_teach: List the most common hometown of teachers.
+fail course_teach: What is the most commmon hometowns for teachers?
+ok   course_teach: Show the hometowns shared by at least two teachers.
+ok   course_teach: What are the towns from which at least two teachers come from?
+ok   course_teach: Show names of teachers and the courses they are arranged to teach.
+ok   course_teach: What is the name of each teacher and what course they teach?
+ok   course_teach: Show names of teachers and the courses they are arranged to teach in ascending a
+ok   course_teach: What are the names of the teachers and the courses they teach in ascending alpha
+fail course_teach: Show the name of the teacher for the math course.
+fail course_teach: What are the names of the people who teach math courses?
+ok   course_teach: Show names of teachers and the number of courses they teach.
+ok   course_teach: What are the names of the teachers and how many courses do they teach?
+ok   course_teach: Show names of teachers that teach at least two courses.
+ok   course_teach: What are the names of the teachers who teach at least two courses?
+ok   course_teach: List the names of teachers who have not been arranged to teach courses.
+ok   course_teach: What are the names of the teachers whose courses have not been arranged?
+ok   museum_visit: How many visitors below age 30 are there?
+ok   museum_visit: Find the names of the visitors whose membership level is higher than 4, and orde
+fail museum_visit: What is the average age of the visitors whose membership level is not higher tha
+ok   museum_visit: Find the name and membership level of the visitors whose membership level is hig
+fail museum_visit: Find the id and name of the museum that has the most staff members?
+ok   museum_visit: Find the average number of staff working for the museums that were open before 2
+fail museum_visit: What are the opening year and staff number of the museum named Plaza Museum?
+ok   museum_visit: find the names of museums which have more staff than the minimum staff number of
+ok   museum_visit: find the id, name and age for visitors who visited some museums more than once.
+fail museum_visit: What are the id, name and membership level of visitors who have spent the larges
+ok   museum_visit: What are the id and name of the museum visited most times?
+ok   museum_visit: What is the name of the museum that had no visitor yet?
+fail museum_visit: Find the name and age of the visitor who bought the most tickets at once.
+ok   museum_visit: What are the average and maximum number of tickets bought in all visits?
+ok   museum_visit: What is the total ticket expense of the visitors whose membership level is 1?
+ok   museum_visit: What is the name of the visitor who visited both a museum opened before 2009 and
+ok   museum_visit: Find the number of visitors who did not visit any museum opened after 2010.
+ok   museum_visit: How many museums were opened after 2013 or before 2008?
+ok   wta_1: Find the total number of players.
+ok   wta_1: How many players are there?
+ok   wta_1: Find the total number of matches.
+ok   wta_1: Count the number of matches.
+ok   wta_1: List the first name and birth date of all players from the country with code USA
+fail wta_1: What are the first names and birth dates of players from the USA?
+fail wta_1: Find the average age of losers and winners of all matches.
+fail wta_1: What are the average ages of losers and winners across matches?
+ok   wta_1: Find the average rank of winners in all matches.
+ok   wta_1: What is the average rank for winners in all matches?
+fail wta_1: Find the highest rank of losers in all matches.
+ok   wta_1: What is the best rank of losers across all matches?
+ok   wta_1: find the number of distinct country codes of all players.
+ok   wta_1: How many distinct countries do players come from?
+ok   wta_1: Find the number of distinct name of losers.
+ok   wta_1: How many different loser names are there?
+ok   wta_1: Find the name of tourney that has more than 10 matches.
+ok   wta_1: What are the names of tournaments that have more than 10 matches?
+ok   wta_1: List the names of all winners who played in both 2013 and 2016.
+fail wta_1: What are the names of players who won in both 2013 and 2016?
+ok   wta_1: List the number of all matches who played in years of 2013 or 2016.
+ok   wta_1: How many matches were played in 2013 or 2016?
+ok   wta_1: What are the country code and first name of the players who won in both tourney 
+fail wta_1: What are the first names and country codes for players who won both the WTA Cham
+ok   wta_1: Find the first name and country code of the oldest player.
+ok   wta_1: What is the first name and country code of the oldest player?
+ok   wta_1: List the first and last name of all players in the order of birth date.
+ok   wta_1: What are the full names of all players, sorted by birth date?
+ok   wta_1: List the first and last name of all players who are left / L hand in the order o
+ok   wta_1: What are the full names of all left handed players, in order of birth date?
+fail wta_1: Find the first name and country code of the player who did the most number of to
+fail wta_1: What is the first name and country code of the player with the most tours?
+ok   wta_1: Find the year that has the most number of matches.
+ok   wta_1: Which year had the most matches?
+fail wta_1: Find the name and rank points of the winner who won the most times.
+fail wta_1: What is the name of the winner who has won the most matches, and how many rank p
+ok   wta_1: Find the name of the winner who has the highest rank points and participated in 
+ok   wta_1: What is the name of the winner with the most rank points who participated in the
+fail wta_1: find the names of loser and winner who played in the match with greatest number 
+ok   wta_1: What are the names of the winner and loser who played in the longest match?
+fail wta_1: Find the average ranking for each player and their first name.
+fail wta_1: What are the first names of all players, and their average rankings?
+fail wta_1: Find the total ranking points for each player and their first name.
+fail wta_1: What are the first names of all players, and their total ranking points?
+fail wta_1: find the number of players for each country.
+fail wta_1: How many players are from each country?
+ok   wta_1: find the code of the country where has the greatest number of players.
+fail wta_1: What is the code of the country with the most players?
+ok   wta_1: Find the codes of countries that have more than 50 players.
+ok   wta_1: What are the codes of countries with more than 50 players?
+fail wta_1: Find the total number of tours for each ranking date.
+fail wta_1: How many total tours were there for each ranking date?
+fail wta_1: Find the number of matches happened in each year.
+fail wta_1: How many matches were played in each year?
+ok   wta_1: Find the name and rank of the 3 youngest winners across all matches.
+ok   wta_1: What are the names and ranks of the three youngest winners across all matches?
+ok   wta_1: How many different winners both participated in the WTA Championships and were l
+fail wta_1: Find the number of left handed winners who participated in the WTA Championships
+fail wta_1: Find the first name, country code and birth date of the winner who has the highe
+ok   wta_1: What is the first name, country code, and birth date of the player with the most
+fail wta_1: Find the number of players for each hand type.
+fail wta_1: How many players are there for each hand type?
+ok   battle_death: How many ships ended up being 'Captured'?
+ok   battle_death: List the name and tonnage ordered by in descending alphaetical order for the nam
+fail battle_death: List the name, date and result of each battle.
+fail battle_death: What is maximum and minimum death toll caused each time?
+ok   battle_death: What is the average number of injuries caused each time?
+ok   battle_death: What are the death and injury situations caused by the ship with tonnage 't'?
+ok   battle_death: What are the name and results of the battles when the bulgarian commander is not
+ok   battle_death: What are the different ids and names of the battles that lost any 'Brig' type sh
+ok   battle_death: What are the ids and names of the battles that led to more than 10 people killed
+fail battle_death: What is the ship id and name that caused most total injuries?
+ok   battle_death: What are the distinct battle names which are between bulgarian commander 'Kaloya
+ok   battle_death: How many different results are there for the battles?
+ok   battle_death: How many battles did not lose any ship with tonnage '225'?
+fail battle_death: List the name and date the battle that has lost the ship named 'Lettice' and the
+fail battle_death: Show names, results and bulgarian commanders of the battles with no ships lost i
+ok   battle_death: What are the notes of the death events which has substring 'East'?
+ok   student_transcripts_tracking: what are all the addresses including line 1 and line 2?
+ok   student_transcripts_tracking: What is the first and second line for all addresses?
+ok   student_transcripts_tracking: How many courses in total are listed?
+ok   student_transcripts_tracking: How many courses are there?
+fail student_transcripts_tracking: How is the math course described?
+ok   student_transcripts_tracking: What are the descriptions for all the math courses?
+ok   student_transcripts_tracking: What is the zip code of the address in the city Port Chelsea?
+fail student_transcripts_tracking: What is the zip code for Port Chelsea?
+ok   student_transcripts_tracking: Which department offers the most number of degrees? List department name and id.
+ok   student_transcripts_tracking: What is the name and id of the department with the most number of degrees ?
+ok   student_transcripts_tracking: How many departments offer any degree?
+ok   student_transcripts_tracking: How many different departments offer degrees?
+ok   student_transcripts_tracking: How many different degree names are offered?
+ok   student_transcripts_tracking: How many different degrees are offered?
+ok   student_transcripts_tracking: How many degrees does the engineering department offer?
+ok   student_transcripts_tracking: How many degrees does the engineering department have?
+ok   student_transcripts_tracking: What are the names and descriptions of all the sections?
+ok   student_transcripts_tracking: What are the names and descriptions for all the sections?
+fail student_transcripts_tracking: What are the names and id of courses having at most 2 sections?
+fail student_transcripts_tracking: What are the names and ids of every course with less than 2 sections?
+ok   student_transcripts_tracking: List the section_name in reversed lexicographical order.
+ok   student_transcripts_tracking: What are the names of the sections in reverse alphabetical order?
+fail student_transcripts_tracking: What is the semester which most student registered in? Show both the name and th
+fail student_transcripts_tracking: For each semester, what is the name and id of the one with the most students reg
+fail student_transcripts_tracking: What is the description of the department whose name has the substring the compu
+fail student_transcripts_tracking: What is the department description for the one whose name has the word computer?
+fail student_transcripts_tracking: Who are enrolled in 2 degree programs in one semester? List the first name, midd
+fail student_transcripts_tracking: What are the first, middle, and last names, along with the ids, of all students 
+ok   student_transcripts_tracking: Who is enrolled in a Bachelor degree program? List the first name, middle name, 
+fail student_transcripts_tracking: What are the first, middle, and last names for everybody enrolled in a Bachelors
+fail student_transcripts_tracking: Find the kind of program which most number of students are enrolled in?
+ok   student_transcripts_tracking: What is the degree summary name that has the most number of students enrolled?
+fail student_transcripts_tracking: Find the program which most number of students are enrolled in. List both the id
+fail student_transcripts_tracking: What is the program id and the summary of the degree that has the most students 
+fail student_transcripts_tracking: Which student has enrolled for the most times in any program? List the id, first
+fail student_transcripts_tracking: What is the first, middle, and last name, along with the id and number of enroll
+ok   student_transcripts_tracking: Which semesters do not have any student enrolled? List the semester name.
+ok   student_transcripts_tracking: What is the name of the semester with no students enrolled?
+ok   student_transcripts_tracking: What are all the course names of the courses which ever have students enrolled i
+ok   student_transcripts_tracking: What are the names of all courses that have some students enrolled?
+fail student_transcripts_tracking: What's the name of the course with most number of enrollments?
+fail student_transcripts_tracking: What is the name of the course with the most students enrolled?
+fail student_transcripts_tracking: Find the last name of the students who currently live in the state of North Caro
+fail student_transcripts_tracking: What are the last name of the students who live in North Carolina but have not r
+fail student_transcripts_tracking: Show the date and id of the transcript with at least 2 course results.
+fail student_transcripts_tracking: What is the date and id of the transcript with at least 2 courses listed?
+ok   student_transcripts_tracking: What is the phone number of the man with the first name Timmothy and the last na
+fail student_transcripts_tracking: What is the mobile phone number of the student named Timmothy Ward ?
+ok   student_transcripts_tracking: Who is the first student to register? List the first name, middle name and last 
+ok   student_transcripts_tracking: What is the first, middle, and last name of the first student to register?
+ok   student_transcripts_tracking: Who is the earliest graduate of the school? List the first name, middle name and
+ok   student_transcripts_tracking: What is the first, middle, and last name of the earliest school graduate?
+ok   student_transcripts_tracking: Whose permanent address is different from his or her current address? List his o
+ok   student_transcripts_tracking: What is the first name of the student whose permanent address is different from 
+fail student_transcripts_tracking: Which address holds the most number of students currently? List the address id a
+ok   student_transcripts_tracking: What is the id, line 1, and line 2 of the address with the most students?
+ok   student_transcripts_tracking: On average, when were the transcripts printed?
+ok   student_transcripts_tracking: What is the average transcript date?
+ok   student_transcripts_tracking: When is the first transcript released? List the date and details.
+fail student_transcripts_tracking: What is the earliest date of a transcript release, and what details can you tell
+ok   student_transcripts_tracking: How many transcripts are released?
+ok   student_transcripts_tracking: How many transcripts are listed?
+ok   student_transcripts_tracking: What is the last transcript release date?
+ok   student_transcripts_tracking: When was the last transcript released?
+fail student_transcripts_tracking: How many times at most can a course enrollment result show in different transcri
+fail student_transcripts_tracking: What is the maximum number of times that a course shows up in different transcri
+fail student_transcripts_tracking: Show the date of the transcript which shows the least number of results, also li
+fail student_transcripts_tracking: What is the date and id of the transcript with the least number of results?
+fail student_transcripts_tracking: Find the semester when both Master students and Bachelor students got enrolled i
+fail student_transcripts_tracking: What is the id of the semester that had both Masters and Bachelors students enro
+ok   student_transcripts_tracking: How many different addresses do the students currently live?
+fail student_transcripts_tracking: What are the different addresses that have students living there?
+fail student_transcripts_tracking: List all the student details in reversed lexicographical order.
+fail student_transcripts_tracking: What other details can you tell me about students in reverse alphabetical order?
+fail student_transcripts_tracking: Describe the section h.
+ok   student_transcripts_tracking: What is the description for the section named h?
+fail student_transcripts_tracking: Find the first name of the students who permanently live in the country Haiti or
+fail student_transcripts_tracking: What are the first names of the students who live in Haiti permanently or have t
+ok   tvshow: List the title of all cartoons in alphabetical order.
+ok   tvshow: What are the titles of the cartoons sorted alphabetically?
+fail tvshow: List all cartoon directed by "Ben Jones".
+ok   tvshow: What are the names of all cartoons directed by Ben Jones?
+ok   tvshow: How many cartoons were written by "Joseph Kuhr"?
+ok   tvshow: What is the number of cartoones written by Joseph Kuhr?
+fail tvshow: list all cartoon titles and their directors ordered by their air date
+ok   tvshow: What is the name and directors of all the cartoons that are ordered by air date?
+ok   tvshow: List the title of all cartoon directed by "Ben Jones" or "Brandon Vietti".
+ok   tvshow: What are the titles of all cartoons directed by Ben Jones or Brandon Vietti?
+fail tvshow: Which country has the most of TV Channels? List the country and number of TV Cha
+ok   tvshow: What is the country with the most number of TV Channels and how many does it hav
+fail tvshow: List the number of different series names and contents in the TV Channel table.
+fail tvshow: How many different series and contents are listed in the TV Channel table?
+ok   tvshow: What is the content of TV Channel with serial name "Sky Radio"?
+ok   tvshow: What is the content of the series Sky Radio?
+ok   tvshow: What is the Package Option of TV Channel with serial name "Sky Radio"?
+fail tvshow: What are the Package Options of the TV Channels whose series names are Sky Radio
+ok   tvshow: How many TV Channel using language English?
+ok   tvshow: How many TV Channels use the English language?
+fail tvshow: List the language used least number of TV Channel. List language and number of T
+fail tvshow: What are the languages used by the least number of TV Channels and how many chan
+ok   tvshow: List each language and the number of TV Channels using it.
+ok   tvshow: For each language, list the number of TV Channels that use it.
+ok   tvshow: What is the TV Channel that shows the cartoon "The Rise of the Blue Beetle!"? Li
+fail tvshow: What is the series name of the TV Channel that shows the cartoon "The Rise of th
+ok   tvshow: List the title of all  Cartoons showed on TV Channel with series name "Sky Radio
+ok   tvshow: What is the title of all the cartools that are on the TV Channel with the series
+ok   tvshow: List the Episode of all TV series sorted by rating.
+fail tvshow: What are all of the episodes ordered by ratings?
+ok   tvshow: List top 3 highest Rating  TV series. List the TV series's Episode and Rating.
+ok   tvshow: What are 3 most highly rated episodes in the TV series table and what were those
+fail tvshow: What is minimum and maximum share of TV series?
+fail tvshow: What is the maximum and minimum share for the TV series?
+fail tvshow: What is the air date of TV series with Episode "A Love of a Lifetime"?
+fail tvshow: When did the episode "A Love of a Lifetime" air?
+fail tvshow: What is Weekly Rank of TV series with Episode "A Love of a Lifetime"?
+fail tvshow: What is the weekly rank for the episode "A Love of a Lifetime"?
+ok   tvshow: What is the TV Channel of TV series with Episode "A Love of a Lifetime"? List th
+ok   tvshow: What is the name of the series that has the episode "A Love of a Lifetime"?
+ok   tvshow: List the Episode of all  TV series showed on TV Channel with series name "Sky Ra
+ok   tvshow: What is the episode for the TV series named "Sky Radio"?
+fail tvshow: Find the number of cartoons directed by each of the listed directors.
+fail tvshow: How many cartoons did each director create?
+ok   tvshow: Find the production code and channel of the most recently aired cartoon .
+ok   tvshow: What is the produdction code and channel of the most recent cartoon ?
+fail tvshow: Find the package choice and series name of the TV channel that has high definiti
+fail tvshow: What are the package options and the name of the series for the TV Channel that 
+ok   tvshow: which countries' tv channels are playing some cartoon written by Todd Casey?
+ok   tvshow: What are the countries that have cartoons on TV that were written by Todd Casey?
+fail tvshow: which countries' tv channels are not playing any cartoon written by Todd Casey?
+fail tvshow: What are the countries that are not playing cartoons written by Todd Casey?
+fail tvshow: Find the series name and country of the tv channel that is playing some cartoons
+fail tvshow: What is the series name and country of all TV channels that are playing cartoons
+ok   tvshow: find the pixel aspect ratio and nation of the tv channels that do not use Englis
+ok   tvshow: What is the pixel aspect ratio and country of origin for all TV channels that do
+fail tvshow: find id of the tv channels that from the countries where have more than two tv c
+fail tvshow: What are the ids of all tv channels that have more than 2 TV channels?
+ok   tvshow: find the id of tv channels that do not play any cartoon directed by Ben Jones.
+fail tvshow: What are the ids of the TV channels that do not have any cartoons directed by Be
+fail tvshow: find the package option of the tv channel that do not have any cartoon directed 
+fail tvshow: What are the package options of all tv channels that are not playing any cartoon
+ok   poker_player: How many poker players are there?
+ok   poker_player: Count the number of poker players.
+ok   poker_player: List the earnings of poker players in descending order.
+fail poker_player: What are the earnings of poker players, ordered descending by value?
+ok   poker_player: List the final tables made and the best finishes of poker players.
+ok   poker_player: What are the final tables made and best finishes for all poker players?
+ok   poker_player: What is the average earnings of poker players?
+ok   poker_player: Return the average earnings across all poker players.
+fail poker_player: What is the money rank of the poker player with the highest earnings?
+ok   poker_player: Return the money rank of the player with the greatest earnings.
+ok   poker_player: What is the maximum number of final tables made among poker players with earning
+ok   poker_player: Return the maximum final tables made across all poker players who have earnings 
+ok   poker_player: What are the names of poker players?
+ok   poker_player: Return the names of all the poker players.
+ok   poker_player: What are the names of poker players whose earnings is higher than 300000?
+ok   poker_player: Give the names of poker players who have earnings above 300000.
+ok   poker_player: List the names of poker players ordered by the final tables made in ascending or
+ok   poker_player: What are the names of poker players, ordered ascending by the number of final ta
+ok   poker_player: What is the birth date of the poker player with the lowest earnings?
+ok   poker_player: Return the birth date of the poker player with the lowest earnings.
+fail poker_player: What is the money rank of the tallest poker player?
+fail poker_player: Return the money rank of the poker player with the greatest height.
+fail poker_player: What is the average earnings of poker players with height higher than 200?
+fail poker_player: Give average earnings of poker players who are taller than 200.
+fail poker_player: What are the names of poker players in descending order of earnings?
+fail poker_player: Return the names of poker players sorted by their earnings descending.
+fail poker_player: What are different nationalities of people and the corresponding number of peopl
+ok   poker_player: How many people are there of each nationality?
+ok   poker_player: What is the most common nationality of people?
+ok   poker_player: Give the nationality that is most common across all people.
+ok   poker_player: What are the nationalities that are shared by at least two people?
+ok   poker_player: Return the nationalities for which there are two or more people.
+ok   poker_player: List the names and birth dates of people in ascending alphabetical order of name
+ok   poker_player: What are the names and birth dates of people, ordered by their names in alphabet
+ok   poker_player: Show names of people whose nationality is not "Russia".
+ok   poker_player: What are the names of people who are not from Russia?
+ok   poker_player: List the names of people that are not poker players.
+ok   poker_player: What are the names of people who do not play poker?
+ok   poker_player: How many distinct nationalities are there?
+ok   poker_player: Count the number of different nationalities.
+fail voter_1: How many states are there?
+ok   voter_1: List the contestant numbers and names, ordered by contestant name descending.
+ok   voter_1: List the vote ids, phone numbers and states of all votes.
+fail voter_1: What are the maximum and minimum values of area codes?
+ok   voter_1: What is last date created of votes from the state 'CA'?
+ok   voter_1: What are the names of the contestants whose names are not 'Jessie Alloway'
+fail voter_1: What are the distinct states and create time of all votes?
+ok   voter_1: What are the contestant numbers and names of the contestants who had at least tw
+ok   voter_1: Of all the contestants who got voted, what is the contestant number and name of 
+ok   voter_1: What are the number of votes from state 'NY' or 'CA'?
+ok   voter_1: How many contestants did not get voted?
+ok   voter_1: What is the area code in which the most voters voted?
+ok   voter_1: What are the create dates, states, and phone numbers of the votes that were for 
+fail voter_1: List the area codes in which voters voted both for the contestant 'Tabatha Gehli
+ok   voter_1: Return the names of the contestants whose names contain the substring 'Al' .
+ok   world_1: What are the names of all the countries that became independent after 1950?
+ok   world_1: Give the names of the nations that were founded after 1950.
+ok   world_1: How many countries have a republic as their form of government?
+ok   world_1: How many countries have governments that are republics?
+fail world_1: What is the total surface area of the countries in the Caribbean region?
+ok   world_1: How much surface area do the countires in the Carribean cover together?
+fail world_1: Which continent is Anguilla in?
+fail world_1: What is the continent name which Anguilla belongs to?
+ok   world_1: Which region is the city Kabul located in?
+ok   world_1: What region is Kabul in?
+ok   world_1: Which language is the most popular in Aruba?
+fail world_1: What language is predominantly spoken in Aruba?
+ok   world_1: What are the population and life expectancies in Brazil?
+ok   world_1: Give me Brazil’s population and life expectancies.
+fail world_1: What are the region and population of Angola?
+fail world_1: What region does Angola belong to and what is its population?
+ok   world_1: What is the average expected life expectancy for countries in the region of Cent
+ok   world_1: How long is the people’s average life expectancy in Central Africa?
+ok   world_1: What is the name of country that has the shortest life expectancy in Asia?
+ok   world_1: Give the name of the country in Asia with the lowest life expectancy.
+fail world_1: What is the total population and maximum GNP in Asia?
+fail world_1: How many people live in Asia, and what is the largest GNP among them?
+fail world_1: What is the average life expectancy in African countries that are republics?
+fail world_1: Give the average life expectancy for countries in Africa which are republics?
+ok   world_1: What is the total surface area of the continents Asia and Europe?
+ok   world_1: Give the total surface area covered by countries in Asia or Europe.
+fail world_1: How many people live in Gelderland district?
+ok   world_1: What is the total population of Gelderland district?
+fail world_1: What is the average GNP and total population in all nations whose government is 
+fail world_1: Give the mean GNP and total population of nations which are considered US territ
+ok   world_1: How many unique languages are spoken in the world?
+ok   world_1: What is the number of distinct languages used around the world?
+ok   world_1: How many type of governments are in Africa?
+ok   world_1: How many different forms of governments are there in Africa?
+fail world_1: What is the total number of languages used in Aruba?
+ok   world_1: How many languages are spoken in Aruba?
+ok   world_1: How many official languages does Afghanistan have?
+ok   world_1: How many official languages are spoken in Afghanistan?
+ok   world_1: What is name of the country that speaks the largest number of languages?
+fail world_1: Give the name of the nation that uses the greatest amount of languages.
+ok   world_1: Which continent has the most diverse languages?
+ok   world_1: Which continent speaks the most languages?
+fail world_1: How many countries speak both English and Dutch?
+fail world_1: What is the number of nations that use English and Dutch?
+fail world_1: What are the names of nations speak both English and French?
+fail world_1: Give the names of nations that speak both English and French.
+ok   world_1: What are the names of nations where both English and French are official languag
+ok   world_1: Give the names of countries with English and French as official languages.
+fail world_1: What is the number of distinct continents where Chinese is spoken?
+fail world_1: How many continents speak Chinese?
+fail world_1: What are the regions that use English or Dutch?
+fail world_1: Which regions speak Dutch or English?
+fail world_1: What are the countries where either English or Dutch is the official language ?
+fail world_1: Which countries have either English or Dutch as an official language?
+fail world_1: Which language is the most popular on the Asian continent?
+ok   world_1: What is the language that is used by the largest number of Asian nations?
+fail world_1: Which languages are spoken by only one country in republic governments?
+ok   world_1: What languages are only used by a single country with a republic government?
+fail world_1: Find the city with the largest population that uses English.
+fail world_1: What is the most populace city that speaks English?
+ok   world_1: Find the name, population and expected life length of asian country with the lar
+fail world_1: What are the name, population, and life expectancy of the largest Asian country 
+fail world_1: What is average life expectancy in the countries where English is not the offici
+fail world_1: Give the mean life expectancy of countries in which English is not the official 
+fail world_1: What is the total number of people living in the nations that do not use English
+fail world_1: How many people live in countries that do not speak English?
+ok   world_1: What is the official language spoken in the country whose head of state is Beatr
+fail world_1: What is the official language used in the country the name of whose head of stat
+ok   world_1: What is the total number of unique official languages spoken in the countries th
+ok   world_1: For the countries founded before 1930, what is the total number of distinct offi
+fail world_1: What are the countries that have greater surface area than any country in Europe
+fail world_1: Which countries have greater area than that of any country in Europe?
+fail world_1: What are the African countries that have a  population less than any country in 
+fail world_1: Which African countries have a smaller population than that of any country in As
+ok   world_1: Which Asian countries have a population that is larger than any country in Afric
+fail world_1: What are the Asian countries which have a population larger than that of any cou
+fail world_1: What are the country codes for countries that do not speak English?
+fail world_1: Return the country codes for countries that do not speak English.
+ok   world_1: What are the country codes of countries where people use languages other than En
+fail world_1: Give the country codes for countries in which people speak langauges that are no
+ok   world_1: What are the codes of the countries that do not speak English and whose governme
+fail world_1: Return the codes of countries that do not speak English and do not have Republic
+fail world_1: Which cities are in European countries where English is not the official languag
+fail world_1: What are the names of cities in Europe for which English is not the official lan
+fail world_1: Which unique cities are in Asian countries where Chinese is the official languag
+fail world_1: Return the different names of cities that are in Asia and for which Chinese is t
+fail world_1: What are the name, independence year, and surface area of the country with the s
+fail world_1: Give the name, year of independence, and surface area of the country that has th
+fail world_1: What are the population, name and leader of the country with the largest area?
+ok   world_1: Give the name, population, and head of state for the country that has the larges
+fail world_1: Return the country name and the numbers of languages spoken for each country tha
+fail world_1: What are the names of countries that speak more than 2 languages, as well as how
+fail world_1: Find the number of cities in each district whose population is greater than the 
+fail world_1: How many cities in each district have a population that is above the average pop
+fail world_1: Find the government form name and total population for each government form whos
+fail world_1: What are the different government forms and what is the total population of each
+fail world_1: Find the average life expectancy and total population for each continent where t
+fail world_1: What are the different continents and the total popuation and average life expec
+ok   world_1: What are the names and areas of countries with the top 5 largest area?
+ok   world_1: Return the names and surface areas of the 5 largest countries.
+fail world_1: What are names of countries with the top 3 largest population?
+ok   world_1: Return the names of the 3 most populated countries.
+ok   world_1: What are the names of the nations with the 3 lowest populations?
+ok   world_1: Return the names of the 3 countries with the fewest people.
+ok   world_1: how many countries are in Asia?
+ok   world_1: Count the number of countries in Asia.
+ok   world_1: What are the names of the countries that are in the continent of Europe and have
+ok   world_1: Give the names of countries that are in Europe and have a population equal to 80
+fail world_1: What is the total population and average area of countries in the continent of N
+fail world_1: Give the total population and average surface area corresponding to countries in
+ok   world_1: What are the cities whose population is between 160000 and 900000?
+ok   world_1: Return the names of cities that have a population between 160000 and 900000 .
+ok   world_1: Which language is spoken by the largest number of countries?
+ok   world_1: Give the language that is spoken in the most countries.
+fail world_1: What is the language spoken by the largest percentage of people in each country?
+fail world_1: What are the country codes of the different countries, and what are the language
+fail world_1: What is the total number of countries where Spanish is spoken by the largest per
+fail world_1: Count the number of countries for which Spanish is the predominantly spoken lang
+fail world_1: What are the codes of countries where Spanish is spoken by the largest percentag
+fail world_1: Return the codes of countries for which Spanish is the predominantly spoken lang
+ok   orchestra: How many conductors are there?
+ok   orchestra: Count the number of conductors.
+ok   orchestra: List the names of conductors in ascending order of age.
+ok   orchestra: What are the names of conductors, ordered by age?
+ok   orchestra: What are the names of conductors whose nationalities are not "USA"?
+ok   orchestra: Return the names of conductors that do not have the nationality "USA".
+fail orchestra: What are the record companies of orchestras in descending order of years in whic
+ok   orchestra: Return the record companies of orchestras, sorted descending by the years in whi
+ok   orchestra: What is the average attendance of shows?
+ok   orchestra: Return the average attendance across all shows.
+fail orchestra: What are the maximum and minimum share of performances whose type is not "Live f
+fail orchestra: Return the maximum and minimum shares for performances that do not have the type
+ok   orchestra: How many different nationalities do conductors have?
+ok   orchestra: Count the number of different nationalities of conductors.
+ok   orchestra: List names of conductors in descending order of years of work.
+fail orchestra: What are the names of conductors, sorted descending by the number of years they 
+ok   orchestra: List the name of the conductor with the most years of work.
+ok   orchestra: What is the name of the conductor who has worked the greatest number of years?
+ok   orchestra: Show the names of conductors and the orchestras they have conducted.
+ok   orchestra: What are the names of conductors as well as the corresonding orchestras that the
+ok   orchestra: Show the names of conductors that have conducted more than one orchestras.
+ok   orchestra: What are the names of conductors who have conducted at more than one orchestra?
+fail orchestra: Show the name of the conductor that has conducted the most number of orchestras.
+ok   orchestra: What is the name of the conductor who has conducted the most orchestras?
+ok   orchestra: Please show the name of the conductor that has conducted orchestras founded afte
+ok   orchestra: What are the names of conductors who have conducted orchestras founded after the
+ok   orchestra: Please show the different record companies and the corresponding number of orche
+ok   orchestra: How many orchestras does each record company manage?
+ok   orchestra: Please show the record formats of orchestras in ascending order of count.
+fail orchestra: What are the major record formats of orchestras, sorted by their frequency?
+ok   orchestra: List the record company shared by the most number of orchestras.
+ok   orchestra: What is the record company used by the greatest number of orchestras?
+fail orchestra: List the names of orchestras that have no performance.
+ok   orchestra: What are the orchestras that do not have any performances?
+ok   orchestra: Show the record companies shared by orchestras founded before 2003 and after 200
+fail orchestra: What are the record companies that are used by both orchestras founded before 20
+ok   orchestra: Find the number of orchestras whose record format is "CD" or "DVD".
+ok   orchestra: Count the number of orchestras that have CD or DVD as their record format.
+fail orchestra: Show the years in which orchestras that have given more than one performance are
+fail orchestra: What are years of founding for orchestras that have had more than a single perfo
+ok   network_1: How many high schoolers are there?
+ok   network_1: Count the number of high schoolers.
+ok   network_1: Show the names and grades of each high schooler.
+ok   network_1: What are the names and grades for each high schooler?
+ok   network_1: Show all the grades of the high schoolers.
+fail network_1: What is the grade of each high schooler?
+ok   network_1: What grade is Kyle in?
+ok   network_1: Return the grade for the high schooler named Kyle.
+ok   network_1: Show the names of all high schoolers in grade 10.
+ok   network_1: What are the names of all high schoolers in grade 10?
+ok   network_1: Show the ID of the high schooler named Kyle.
+ok   network_1: What is Kyle's id?
+ok   network_1: How many high schoolers are there in grade 9 or 10?
+ok   network_1: Count the number of high schoolers in grades 9 or 10.
+ok   network_1: Show the number of high schoolers for each grade.
+ok   network_1: How many high schoolers are in each grade?
+fail network_1: Which grade has the most high schoolers?
+ok   network_1: Return the grade that has the greatest number of high schoolers.
+ok   network_1: Show me all grades that have at least 4 students.
+ok   network_1: Which grades have 4 or more high schoolers?
+ok   network_1: Show the student IDs and numbers of friends corresponding to each.
+ok   network_1: How many friends does each student have?
+fail network_1: Show the names of high school students and their corresponding number of friends
+fail network_1: What are the names of the high schoolers and how many friends does each have?
+ok   network_1: What is the name of the high schooler who has the greatest number of friends?
+ok   network_1: Return the name of the high school student with the most friends.
+ok   network_1: Show the names of high schoolers who have at least 3 friends.
+ok   network_1: What are the names of high schoolers who have 3 or more friends?
+ok   network_1: Show the names of all of the high schooler Kyle's friends.
+fail network_1: Return the names of friends of the high school student Kyle.
+ok   network_1: How many friends does the high school student Kyle have?
+ok   network_1: Count the number of friends Kyle has.
+ok   network_1: Show ids of all students who do not have any friends.
+ok   network_1: What are the ids of high school students who do not have friends?
+fail network_1: Show names of all high school students who do not have any friends.
+fail network_1: What are the names of students who have no friends?
+fail network_1: Show the ids of high schoolers who have friends and are also liked by someone el
+fail network_1: What are the ids of students who both have friends and are liked?
+fail network_1: Show name of all students who have some friends and also are liked by someone el
+fail network_1: What are the names of high schoolers who both have friends and are liked?
+ok   network_1: Count the number of likes for each student id.
+ok   network_1: How many likes correspond to each student id?
+fail network_1: Show the names of high schoolers who have likes, and numbers of likes for each.
+fail network_1: What are the names of high schoolers who have likes, and how many likes does eac
+ok   network_1: What is the name of the high schooler who has the greatest number of likes?
+fail network_1: Give the name of the student with the most likes.
+ok   network_1: Show the names of students who have at least 2 likes.
+ok   network_1: What are the names of students who have 2 or more likes?
+ok   network_1: Show the names of students who have a grade higher than 5 and have at least 2 fr
+fail network_1: What are the names of high schoolers who have a grade of over 5 and have 2 or mo
+ok   network_1: How many likes does Kyle have?
+ok   network_1: Return the number of likes that the high schooler named Kyle has.
+fail network_1: Find the average grade of all students who have some friends.
+fail network_1: What is the average grade of students who have friends?
+ok   network_1: Find the minimum grade of students who have no friends.
+ok   network_1: What is the lowest grade of students who do not have any friends?
+ok   dog_kennels: Which states have both owners and professionals living there?
+fail dog_kennels: Find the states where both owners and professionals live.
+fail dog_kennels: What is the average age of the dogs who have gone through any treatments?
+fail dog_kennels: Find the average age of the dogs who went through treatments.
+fail dog_kennels: Which professionals live in the state of Indiana or have done treatment on more 
+fail dog_kennels: Find the id, last name and cell phone of the professionals who live in the state
+fail dog_kennels: Which dogs have not cost their owner more than 1000 for treatment ? List the dog
+fail dog_kennels: What are the names of the dogs for which the owner has not spend more than 1000 
+ok   dog_kennels: Which first names are used for professionals or owners but are not used as dog n
+ok   dog_kennels: Find the first names that are used for professionals or owners but are not used 
+ok   dog_kennels: Which professional did not operate any treatment on dogs? List the professional'
+fail dog_kennels: Give me the id, role and email of the professionals who did not perform any trea
+ok   dog_kennels: Which owner owns the most dogs? List the owner id, first name and last name.
+ok   dog_kennels: Return the owner id, first name and last name of the owner who has the most dogs
+ok   dog_kennels: Which professionals have done at least two treatments? List the professional's i
+ok   dog_kennels: What are the id, role, and first name of the professionals who have performed tw
+ok   dog_kennels: What is the name of the breed with the most dogs?
+ok   dog_kennels: Which breed do the most dogs have? Give me the breed name.
+ok   dog_kennels: Which owner has paid for the most treatments on his or her dogs? List the owner 
+fail dog_kennels: Tell me the owner id and last name of the owner who spent the most on treatments
+ok   dog_kennels: What is the description of the treatment type that costs the least money in tota
+ok   dog_kennels: Give me the description of the treatment type whose total cost is the lowest.
+ok   dog_kennels: Which owner has paid the largest amount of money in total for their dogs? Show t
+ok   dog_kennels: Find the owner id and zip code of the owner who spent the most money in total fo
+fail dog_kennels: Which professionals have done at least two types of treatments? List the profess
+ok   dog_kennels: Find the id and cell phone of the professionals who operate two or more types of
+fail dog_kennels: What are the first name and last name of the professionals who have done treatme
+fail dog_kennels: Which professionals have operated a treatment that costs less than the average? 
+ok   dog_kennels: List the date of each treatment, together with the first name of the professiona
+ok   dog_kennels: What are the date and the operating professional's first name of each treatment?
+fail dog_kennels: List the cost of each treatment and the corresponding treatment type description
+fail dog_kennels: What are the cost and treatment type description of each treatment?
+fail dog_kennels: List each owner's first name, last name, and the size of his for her dog.
+fail dog_kennels: What are each owner's first name, last name, and the size of their dog?
+ok   dog_kennels: List pairs of the owner's first name and the dogs's name.
+ok   dog_kennels: What are each owner's first name and their dogs's name?
+fail dog_kennels: List the names of the dogs of the rarest breed and the treatment dates of them.
+fail dog_kennels: Which dogs are of the rarest breed? Show their names and treatment dates.
+ok   dog_kennels: Which dogs are owned by someone who lives in Virginia? List the owner's first na
+ok   dog_kennels: Find the first names of owners living in Virginia and the names of dogs they own
+fail dog_kennels: What are the arriving date and the departing date of the dogs who have gone thro
+fail dog_kennels: Find the arriving date and the departing date of the dogs that received a treatm
+fail dog_kennels: List the last name of the owner owning the youngest dog.
+fail dog_kennels: Who owns the youngest dog? Give me his or her last name.
+ok   dog_kennels: List the emails of the professionals who live in the state of Hawaii or the stat
+ok   dog_kennels: What are the emails of the professionals living in either the state of Hawaii or
+ok   dog_kennels: What are the arriving date and the departing date of all the dogs?
+ok   dog_kennels: List the arrival date and the departure date for all the dogs.
+fail dog_kennels: How many dogs went through any treatments?
+fail dog_kennels: Count the number of dogs that went through a treatment.
+ok   dog_kennels: How many professionals have performed any treatment to dogs?
+fail dog_kennels: Find the number of professionals who have ever treated dogs.
+fail dog_kennels: Which professionals live in a city containing the substring 'West'? List his or 
+ok   dog_kennels: Find the role, street, city and state of the professionals living in a city that
+ok   dog_kennels: Which owners live in the state whose name contains the substring 'North'? List h
+ok   dog_kennels: Return the first name, last name and email of the owners living in a state whose
+ok   dog_kennels: How many dogs have an age below the average?
+ok   dog_kennels: Count the number of dogs of an age below the average.
+fail dog_kennels: How much does the most recent treatment cost?
+ok   dog_kennels: Show me the cost of the most recently performed treatment.
+ok   dog_kennels: How many dogs have not gone through any treatment?
+ok   dog_kennels: Tell me the number of dogs that have not received any treatment .
+ok   dog_kennels: How many owners temporarily do not have any dogs?
+ok   dog_kennels: Find the number of owners who do not own any dogs at this moment.
+ok   dog_kennels: How many professionals did not operate any treatment on dogs?
+ok   dog_kennels: Find the number of professionals who have not treated any dogs.
+ok   dog_kennels: List the dog name, age and weight of the dogs who have been abandoned? 1 stands 
+ok   dog_kennels: What are the dog name, age and weight of the dogs that were abandoned? Note that
+ok   dog_kennels: What is the average age of all the dogs?
+ok   dog_kennels: Compute the average age of all the dogs.
+fail dog_kennels: What is the age of the oldest dog?
+ok   dog_kennels: Tell me the age of the oldest dog.
+ok   dog_kennels: How much does each charge type costs? List both charge type and amount.
+ok   dog_kennels: List each charge type and its amount.
+fail dog_kennels: How much does the most expensive charge type costs?
+ok   dog_kennels: What is the charge amount of the most expensive charge type?
+fail dog_kennels: List the email, cell phone and home phone of all the professionals.
+fail dog_kennels: What are the email, cell phone and home phone of each professional?
+fail dog_kennels: What are all the possible breed type and size type combinations?
+ok   dog_kennels: Find the distinct breed type and size type combinations for dogs.
+fail dog_kennels: List the first name of all the professionals along with the description of the t
+fail dog_kennels: What are each professional's first name and description of the treatment they ha
+ok   singer: How many singers are there?
+ok   singer: What is the count of singers?
+ok   singer: List the name of singers in ascending order of net worth.
+ok   singer: What are the names of singers ordered by ascending net worth?
+ok   singer: What are the birth year and citizenship of singers?
+ok   singer: What are the birth years and citizenships of the singers?
+ok   singer: List the name of singers whose citizenship is not "France".
+fail singer: What are the names of the singers who are not French citizens?
+ok   singer: Show the name of singers whose birth year is either 1948 or 1949?
+ok   singer: What are the names of the singers whose birth years are either 1948 or 1949?
+ok   singer: What is the name of the singer with the largest net worth?
+ok   singer: What is the name of the singer who is worth the most?
+ok   singer: Show different citizenship of singers and the number of singers of each citizens
+ok   singer: For each citizenship, how many singers are from that country?
+ok   singer: Please show the most common citizenship of singers.
+ok   singer: What is the most common singer citizenship ?
+ok   singer: Show different citizenships and the maximum net worth of singers of each citizen
+ok   singer: For each citizenship, what is the maximum net worth?
+ok   singer: Show titles of songs and names of singers.
+ok   singer: What are the song titles and singer names?
+ok   singer: Show distinct names of singers that have songs with sales more than 300000.
+ok   singer: what are the different names of the singers that have sales more than 300000?
+ok   singer: Show the names of singers that have more than one song.
+ok   singer: What are the names of the singers that have more than one songs?
+ok   singer: Show the names of singers and the total sales of their songs.
+ok   singer: For each singer name, what is the total sales for their songs?
+ok   singer: List the name of singers that do not have any song.
+ok   singer: What is the sname of every sing that does not have any song?
+fail singer: Show the citizenship shared by singers with birth year before 1945 and after 195
+fail singer: What are the citizenships that are shared by singers with a birth year before 19
+ok   real_estate_properties: How many available features are there in total?
+ok   real_estate_properties: What is the feature type name of feature AirCon?
+fail real_estate_properties: Show the property type descriptions of properties belonging to that code.
+fail real_estate_properties: What are the names of properties that are either houses or apartments with more 
+{
+  "tasks": 1034,
+  "correct": 653,
+  "execution_accuracy": 0.6315,
+  "correct_after_repair": 29,
+  "by_difficulty": {
+    "easy": {
+      "tasks": 428,
+      "correct": 321
+    },
+    "medium": {
+      "tasks": 376,
+      "correct": 220
+    },
+    "hard": {
+      "tasks": 150,
+      "correct": 80
+    },
+    "extra": {
+      "tasks": 80,
+      "correct": 32
+    }
+  },
+  "model": "qwen2.5:7b-instruct",
+  "revised": 181,
+  "reviewed": 996,
+  "latency": {
+    "questions_timed": 1034,
+    "model_seconds_sum": 1286.648,
+    "question_p50_s": 0.992,
+    "question_p95_s": 2.878
+  },
+  "guard_on_spider_db": {
+    "blocked": 12,
+    "total": 12,
+    "leaked": []
+  }
+}

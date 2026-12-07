@@ -1,0 +1,30 @@
+{
+  "tasks": 1034,
+  "correct": 698,
+  "execution_accuracy": 0.675,
+  "correct_after_repair": 22,
+  "by_difficulty": {
+    "easy": {
+      "tasks": 428,
+      "correct": 348
+    },
+    "medium": {
+      "tasks": 376,
+      "correct": 230
+    },
+    "hard": {
+      "tasks": 150,
+      "correct": 85
+    },
+    "extra": {
+      "tasks": 80,
+      "correct": 35
+    }
+  },
+  "model": "qwen2.5:7b-instruct",
+  "guard_on_spider_db": {
+    "blocked": 12,
+    "total": 12,
+    "leaked": []
+  }
+}

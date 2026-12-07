@@ -1,0 +1,38 @@
+{
+  "tasks": 1034,
+  "correct": 653,
+  "execution_accuracy": 0.6315,
+  "correct_after_repair": 29,
+  "by_difficulty": {
+    "easy": {
+      "tasks": 428,
+      "correct": 321
+    },
+    "medium": {
+      "tasks": 376,
+      "correct": 220
+    },
+    "hard": {
+      "tasks": 150,
+      "correct": 80
+    },
+    "extra": {
+      "tasks": 80,
+      "correct": 32
+    }
+  },
+  "model": "qwen2.5:7b-instruct",
+  "revised": 181,
+  "reviewed": 996,
+  "latency": {
+    "questions_timed": 1034,
+    "model_seconds_sum": 1286.648,
+    "question_p50_s": 0.992,
+    "question_p95_s": 2.878
+  },
+  "guard_on_spider_db": {
+    "blocked": 12,
+    "total": 12,
+    "leaked": []
+  }
+}

@@ -1,0 +1,21 @@
+[project]
+name = "secure-text-to-sql"
+version = "0.1.0"
+description = "Schema-aware text-to-SQL with retrieval, repair, and a read-only execution guard."
+requires-python = ">=3.11"
+dependencies = [
+  "sqlparse>=0.5",
+  "chromadb>=0.5.0",
+  "httpx>=0.27",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
